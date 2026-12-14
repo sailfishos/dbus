@@ -1,0 +1,22 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Matti Viljanen <matti.viljanen@jolla.com>
+Date: Mon, 14 Dec 2026 11:47:52 +0200
+Subject: [PATCH] Disable documentation
+
+---
+ CMakeLists.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 34929109..b27ba2de 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -726,7 +726,7 @@ if(DBUS_ENABLE_MODULAR_TESTS OR DBUS_ENABLE_INTRUSIVE_TESTS)
+     )
+ endif()
+ add_subdirectory( tools )
+-add_subdirectory( doc )
++#add_subdirectory( doc )
+ 
+ 
+ option(DBUS_INSTALL_SYSTEM_LIBS "install required system libraries" OFF)

@@ -4,7 +4,7 @@ Name:       dbus
 %define dbus_user_name messagebus
 
 Summary:    D-Bus message bus
-Version:    1.16.2
+Version:    1.16.6
 Release:    1
 License:    GPLv2+ or AFL
 URL:        https://github.com/sailfishos/dbus
@@ -23,6 +23,7 @@ Patch4:     0004-Enable-building-with-libaudit.patch
 Patch5:     0005-Check-for-monotonic-clock.patch
 Patch6:     0006-Fix-sysconfdir-on-.pc.patch
 Patch7:     0007-Revert-Stop-using-selinux_set_mapping-function.patch
+Patch8:     0008-Disable-documentation.patch
 Requires:   %{name}-libs = %{version}
 Requires:   systemd
 Requires(pre): /usr/sbin/useradd
@@ -77,6 +78,8 @@ Headers and static libraries for D-Bus.
 -DCMAKE_INSTALL_LIBEXECDIR=%{_libexecdir}/dbus-1 \
 -DCMAKE_BUILD_TYPE=Release \
 -DDBUS_ENABLE_XML_DOCS=OFF \
+-DBUS_ENABLE_DOXYGEN_DOCS=OFF \
+-DENABLE_QT_HELP=OFF \
 -DDBUS_BUILD_TESTS=OFF \
 -DDBUS_DISABLE_ASSERT=ON \
 -DDBUS_BUS_ENABLE_INOTIFY=ON \
